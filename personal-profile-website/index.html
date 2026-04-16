@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Personal Profile</title>
+    <link rel="stylesheet" href="style.css">
+<a href="PYTHON_Test.pdf" download class="cv-btn">Download CV</a>
+</head>
+<body>
+
+    <nav>
+<button id="darkToggle">🌙 Dark Mode</button>
+    <div class="logo">My Portfolio</div>
+
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+
+    <div class="nav-links" id="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+<section id="home">
+<img src="20240629_101929~4.jpg" alt="My Photo" class="profile-img">
+    <h1>Hello, I’m Anord</h1>
+    <p>I am a beginner web developer learning HTML, CSS, and JavaScript.</p>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am learning web development step by step.
+        My goal is to create simple and clean websites.
+    </p>
+</section>
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="project-container">
+
+        <div class="project-card">
+            <h3>Personal Website</h3>
+            <p>My first portfolio website built with HTML, CSS and JavaScript.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>To-Do App</h3>
+            <p>A simple task manager using JavaScript.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Landing Page</h3>
+            <p>A modern landing page design using CSS Flexbox.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+  <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <textarea id="message" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+<p id="successMessage"></p>
+</section>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
